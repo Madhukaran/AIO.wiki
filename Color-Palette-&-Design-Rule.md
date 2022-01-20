@@ -1,5 +1,7 @@
 These are the color hex code must be used for the throughout the project.
 
+**Suggested Color:-** #FF8b60
+
 |Name|Hex|RGBA|ColorName|
 |----------------|-------|--------------------------|-------------------------|
 |reddit orange	|#FF5700|	RGBA(255, 86, 0, 1)|	International Orange|
